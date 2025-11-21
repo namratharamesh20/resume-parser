@@ -1,0 +1,19 @@
+python
+sql
+html
+css
+javascript
+machine learning
+deep learning
+pytorch
+tensorflow
+langchain
+rag
+pandas
+numpy
+matplotlib
+git
+github
+fastapi
+api
+data structures
